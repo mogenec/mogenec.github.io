@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Kit | Clean Enough</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛁</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Mo Gets a Life</a>
+    <a class="cta-link no-print" href="#" onclick="window.print();return false;">Save as PDF</a>
+  </div>
+</header>
+
+<main class="kit">
+  <section>
+    <div class="wrap narrow">
+      <span class="eyebrow">You're in<span id="name"></span></span>
+      <h1>Clean Enough</h1>
+      <p class="sub" style="font-size:1.3rem;font-weight:800;color:var(--pink)">The 2% battery shower and hair kit</p>
+      <p>Bookmark this page so you can come back to it. Pick 2 tricks to try this week.</p>
+      <p>I'm Mo. I've been sick for 11.5 years, and a shower is still the hardest thing on my list most days. I put it off as long as I can. Then I forget when my last one was. These are the tricks that get me clean enough to go live my life anyway. None of this is medical advice. It's what works in my bathroom.</p>
+
+      <h2>Before the shower</h2>
+      <ol class="tips">
+        <li><strong>Pick the time your body has.</strong> Mine has to be when my husband is home with the kids, so it's never the same time twice. That counts.</li>
+        <li><strong>Set out your clothes and towel first.</strong> Hunting for socks while dripping wet is a side quest nobody needs.</li>
+      </ol>
+
+      <h2>In the shower</h2>
+      <ol class="tips" style="counter-reset: tip 2">
+        <li><strong>Sit down.</strong> Shower chair, tub edge, whatever you've got. Standing is optional.</li>
+        <li><strong>Pick one job: body or hair.</strong> Both in one day is expert level.</li>
+        <li><strong>Shower at night.</strong> Then you go straight from wet to horizontal.</li>
+      </ol>
+
+      <h2>Hair without a shower</h2>
+      <ol class="tips" style="counter-reset: tip 5">
+        <li><strong>Bathtub faucet wash.</strong> Kneel, rinse, done. Honest warning: some days this wipes me out more than a shower, so it's a sometimes trick.</li>
+        <li><strong>Kitchen sink wash.</strong> Bend over, rinse, call it a spa day.</li>
+        <li><strong>Dry shampoo at night.</strong> It works while you sleep.</li>
+        <li><strong>The bun counts.</strong> Same bun three days in a row? Still a hairstyle.</li>
+      </ol>
+
+      <h2>Getting dressed</h2>
+      <ol class="tips" style="counter-reset: tip 9">
+        <li><strong>Sit down for pants.</strong> One leg at a time, with a break in between.</li>
+        <li><strong>Sit whenever you need to.</strong> Get dressed, then sit. Or sit in the towel first. Both are great. Rest in whatever order your body asks for.</li>
+        <li><strong>Slept in your clothes? They're broken in now.</strong> Wear them again.</li>
+        <li><strong>Deodorant one arm at a time.</strong> The other pit can wait its turn.</li>
+      </ol>
+
+      <h2>After</h2>
+      <ol class="tips" style="counter-reset: tip 13">
+        <li><strong>Slow is cheaper.</strong> Rushing to get to the couch burns more energy than walking there slowly. I learned this the hard way, many times.</li>
+      </ol>
+
+      <p class="closing">Clean enough is clean.</p>
+      <p style="text-align:center">You don't have to earn your life with a perfect shower. Go have some fun with the energy you saved.</p>
+
+      <div class="card no-print" style="margin-top:36px;text-align:center">
+        <h3>Want to wear it?</h3>
+        <p>Shirts and hoodies with my most-loved shower jokes are coming to the shop soon. You'll hear about them first in my emails.</p>
+        <a class="btn" href="https://shop.msandmo.com/?utm_source=clean-enough&amp;utm_medium=kit" style="width:auto">Visit the shop</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Mo Gets a Life · @mo.christensen</p>
+</footer>
+
+<script>
+  try {
+    const n = sessionStorage.getItem("ce_first_name");
+    if (n) document.getElementById("name").textContent = ", " + n;
+  } catch (_) {}
+</script>
+</body>
+</html>
