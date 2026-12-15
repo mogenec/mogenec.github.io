@@ -73,6 +73,11 @@ footer { padding: 30px 0 40px; text-align: center; color: var(--ink-soft); font-
 .tips li { counter-increment: tip; position: relative; padding: 14px 16px 14px 64px; margin: 0 0 12px; background: var(--white); border: 2px solid var(--line); border-radius: var(--radius); }
 .tips li::before { content: counter(tip); position: absolute; left: 14px; top: 12px; width: 36px; height: 36px; border-radius: 50%; background: var(--gold); color: var(--ink); font-weight: 800; display: grid; place-items: center; }
 .tips li strong { display: block; font-size: 1.1rem; }
+.pick { display: block; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line); font-size: .95rem; }
+.pick + .pick { margin-top: 4px; padding-top: 0; border-top: 0; }
+.pick a { font-weight: 800; color: #b8326c; }
+.pick small { color: var(--ink-soft); }
+.disclosure { font-size: .95rem; color: var(--ink-soft); padding: 12px 16px; border-left: 4px solid var(--teal); background: var(--white); }
 .closing { font-family: var(--hand); font-size: 2rem; text-align: center; color: var(--pink); margin: 1.2em 0 .4em; }
 @media (max-width: 760px) {
   .hero-grid { grid-template-columns: 1fr; }
