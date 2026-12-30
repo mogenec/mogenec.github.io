@@ -73,6 +73,8 @@ footer { padding: 30px 0 40px; text-align: center; color: var(--ink-soft); font-
 .tips li { counter-increment: tip; position: relative; padding: 14px 16px 14px 64px; margin: 0 0 12px; background: var(--white); border: 2px solid var(--line); border-radius: var(--radius); }
 .tips li::before { content: counter(tip); position: absolute; left: 14px; top: 12px; width: 36px; height: 36px; border-radius: 50%; background: var(--gold); color: var(--ink); font-weight: 800; display: grid; place-items: center; }
 .tips li strong { display: block; font-size: 1.1rem; }
+.tips li.gear { counter-increment: none; padding-left: 16px; }
+.tips li.gear::before { content: none; }
 .pick { display: block; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line); font-size: .95rem; }
 .pick + .pick { margin-top: 4px; padding-top: 0; border-top: 0; }
 .pick a { font-weight: 800; color: #b8326c; }
